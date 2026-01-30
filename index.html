@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <section class="hero">
+        <div class="title-hero">Image Gallery</div>
+        <div class="description-hero">Explore beautiful collections</div>
+        <button class="call-to-action">Explore Now</button>
+    </section>
+    <section id="gallery" class="filter-container">
+        <h2>Categories</h2>
+        <div class="filter-buttons">
+            <button class="default">All</button>
+            <button>Nature</button>
+            <button>Cars</button>
+            <button>Animals</button>
+        </div>
+    </section>
+    <section class="image-container">
+        <div class="image-box">
+            <img src="Nature/nature1.jpg" alt="nature-image-sunset" loading="lazy" data-category="nature">
+        </div>
+        <div class="image-box">
+            <img src="Animals/animal4.jpg" alt="black-dog" loading="lazy" data-category="animals">
+        </div>
+        <div class="image-box">
+            <img src="Animals/animal7.jpg" alt="tiger" loading="lazy" data-category="animal">
+        </div>
+        <div class="image-box">
+            <img src="Cars/car1.jpg" alt="a-red-car" loading="lazy" data-category="cars">
+        </div>
+        <div class="image-box">
+            <img src="Nature/nature2.jpg" alt="orange-sky" loading="lazy" data-category="nature">
+        </div>
+        <div class="image-box">
+            <img src="Cars/car6.jpg" alt="interior-of-car" loading="lazy" data-category="cars">
+        </div>
+        <div class="image-box">
+            <img src="Nature/nature6.jpg" alt="a-nature-image" loading="lazy" data-category="nature">
+        </div>
+        <div class="image-box">
+            <img src="Nature/nature3.jpg" alt="water" loading="lazy" data-category="nature">
+        </div>
+        <div class="image-box">
+            <img src="Animals/animal3.jpg" alt="fox" loading="lazy" data-category="animals">
+        </div>
+        <div class="image-box">
+            <img src="Cars/car2.jpg" alt="black-car" loading="lazy" data-category="cars">
+        </div>
+        <div class="image-box">
+            <img src="Cars/car4.jpg" alt="car-img" loading="lazy" data-category="cars">
+        </div>
+        <div class="image-box">
+            <img src="Animals/animal5.jpg" alt="cat" loading="lazy" data-category="animals">
+        </div>
+        <div class="image-box">
+            <img src="Nature/nature7.jpg" alt="village" loading="lazy" data-category="nature">
+        </div>
+        <div class="image-box">
+            <img src="Animals/animal1.jpg" alt="giraffe" loading="lazy" data-category="animals">
+        </div>
+        <div class="image-box">
+            <img src="Cars/car9.jpg" alt="car" loading="lazy" data-category="cars">
+        </div>
+
+
+    </section>
+
+    <div class="lightbox" id="lightbox">
+        <span class="close">&times;</span>
+        <img class="lightbox-img" id="lightbox-img">
+        <button class="prev">&#10094;</button>
+        <button class="next">&#10095;</button>
+    </div>
+    
+    <footer>
+        <p>© 2026 Prajwal Butte</p>
+    </footer>
+
+</body>
+<script src="script.js"></script>
+
+</html>
